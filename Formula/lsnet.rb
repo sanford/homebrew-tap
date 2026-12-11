@@ -1,16 +1,9 @@
 class Lsnet < Formula
   desc "Fast, zero-config LAN scanner that identifies what each device is"
   homepage "https://github.com/sanford/lsnet"
-  url "https://github.com/sanford/lsnet/archive/refs/tags/v0.15.1.tar.gz"
-  sha256 "b212e0529f94cac7fb6a4f6250de6ced0d95953658aa613933d7fdaad58b5581"
+  url "https://github.com/sanford/lsnet/archive/refs/tags/v0.15.2.tar.gz"
+  sha256 "64d8256f41e9d93a75cce1bc429fef8f8403f1afb64ece0d90265a27df1c4d2e"
   license "GPL-3.0-or-later"
-
-  bottle do
-    root_url "https://github.com/sanford/homebrew-tap/releases/download/lsnet-0.15.1"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:   "1dcc3b5ce732f2286461b8bd302db50e1198fad39522feaa4d7aa5335d04d3d2"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia: "01a82dd34d2c0cab0974fa80fc71da2dd3dc00adb770158f61a662ecf05856cb"
-    sha256 cellar: :any,                 x86_64_linux:  "26dd4c5d749cdd841aba8f37654bacbd691bf604a6ac6b6b4df5702522abc314"
-  end
 
   head do
     url "https://github.com/sanford/lsnet.git", branch: "main"
@@ -22,8 +15,8 @@ class Lsnet < Formula
   # addresses and silent devices without sudo.
   on_macos do
     on_arm do
-      url "https://github.com/sanford/lsnet/releases/download/v0.15.1/lsnet-macos-arm64.tar.gz"
-      sha256 "f30c4b97af9aa589af20dffed5b66606add6f2bd6f85cceef2c0bee2c7d4bbdf"
+      url "https://github.com/sanford/lsnet/releases/download/v0.15.2/lsnet-macos-arm64.tar.gz"
+      sha256 "4b87d46de6036306b4183151c660bb347652c2509269c83b71fc406ac23f308b"
     end
     on_intel do
       depends_on "rust" => :build
