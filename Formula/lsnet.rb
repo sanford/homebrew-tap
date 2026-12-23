@@ -5,6 +5,13 @@ class Lsnet < Formula
   sha256 "47c82f9ea16e2b1cfc5aaf47c8091c9f5dc5cbc4cefd3cae347081f9b7626ca1"
   license "GPL-3.0-or-later"
 
+  bottle do
+    root_url "https://github.com/sanford/homebrew-tap/releases/download/lsnet-0.16.0"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:   "a08306a6f50fa99411eb86f9431ec1a16f7a7ca8b0718815c9e00b7c89b68a27"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia: "48350f999322f75b40badc9104492d9e1fbe9212d4bc1cc47158f1c8cdecb51c"
+    sha256 cellar: :any,                 x86_64_linux:  "c308d3b92816f1206eb6e47474de5727ec7f7234fafbaaf4d986de04d9ba25e6"
+  end
+
   head do
     url "https://github.com/sanford/lsnet.git", branch: "main"
     depends_on "rust" => :build
